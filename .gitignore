@@ -1,0 +1,15 @@
+# Ignore class files
+*.class
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java logs
+*.log
+
+# Backup files
+*.bak
